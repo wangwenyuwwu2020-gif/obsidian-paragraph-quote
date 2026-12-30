@@ -53,7 +53,7 @@
 
 ### 方式一：手动安装
 
-1. 在 [Releases](https://github.com/wangwenyuwwu2020-gif/obsidian-paragraph-quote/releases/latest) 下载 `段落引用-1.0.5.zip`，解压到你的库的 `.obsidian/plugins/` 目录，得到 `.obsidian/plugins/paragraph-quote/` 文件夹。
+1. 在 [Releases](https://github.com/wangwenyuwwu2020-gif/obsidian-paragraph-quote/releases/latest) 下载 `paragraph-quote-1.0.5.zip`，解压到你的库的 `.obsidian/plugins/` 目录，得到 `.obsidian/plugins/paragraph-quote/` 文件夹。
 2. 或者手动新建 `<你的库>/.obsidian/plugins/paragraph-quote/`，把以下三个文件放进去：
    - `manifest.json`
    - `main.js`
