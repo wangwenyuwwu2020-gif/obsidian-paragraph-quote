@@ -1,0 +1,26 @@
+{
+  "name": "obsidian-paragraph-quote",
+  "version": "1.0.5",
+  "private": true,
+  "description": "Obsidian plugin: insert and jump between cross-note paragraph quotes.",
+  "license": "MIT",
+  "author": "wangwenyuwwu2020-gif",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wangwenyuwwu2020-gif/obsidian-paragraph-quote.git"
+  },
+  "homepage": "https://github.com/wangwenyuwwu2020-gif/obsidian-paragraph-quote#readme",
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node tests/run-tests.mjs"
+  },
+  "devDependencies": {
+    "@codemirror/language": "6.12.1",
+    "@types/node": "24.19.5",
+    "esbuild": "0.28.2",
+    "obsidian": "1.16.0",
+    "typescript": "7.0.2"
+  }
+}

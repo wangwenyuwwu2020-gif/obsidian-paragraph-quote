@@ -1,0 +1,9 @@
+{
+  "id": "paragraph-quote",
+  "name": "段落引用",
+  "version": "1.0.5",
+  "minAppVersion": "1.5.0",
+  "description": "跨笔记划线引用段落：快捷键选文章、在限定的可滚动预览中选文字，插入带来源的引用，点击跳回原段落。",
+  "author": "娃娃鱼",
+  "isDesktopOnly": false
+}
